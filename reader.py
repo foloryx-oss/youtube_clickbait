@@ -18,3 +18,6 @@ def read_csv_files(file_paths):
                 )
 
     return rows
+
+
+    
